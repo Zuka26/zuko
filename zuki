@@ -1,306 +1,252 @@
 [Interface]
-PrivateKey = 2NrylW8jC9+4pU/5iJZ/IOl434Nu6+1msS6CCDuv92Q=
-Address = 10.9.9.4/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = UGz76m2D2ylkRjxHWCEGHfkH4MFXWg/97IeRqsKiqV8=
+Address = 10.66.66.13/32,fd42:42:42::13/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = tIVv6OloUQPxB/RG6ZZUPszDJepvdwoiqFOobLYREu8=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = GXGb8uLcLJjkRHRWocUYaHSx7EqmS/lE39KVkWoIL78=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
 
 
 [Interface]
-PrivateKey = 4EeVXw08WhiiCMetm1Zwr+j7UepRn42e3T9OF9Yl0XE=
-Address = 10.9.9.5/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = 4Bn/6ownFiILMSOk0ItU+cjnXEOzeg9QesIGQrO8Qlg=
+Address = 10.66.66.14/32,fd42:42:42::14/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = v+pGEPKUJyG2ZZwsLSdXyMoNccw5Y2Q9+oZXx5PexFQ=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = UlbwO02F4QNroYwTxeRyGAhAzIe406ROueeDb9U5J4I=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
+
 
 
 [Interface]
-PrivateKey = sAy4xWinbwvEiJyFC0k0ydnksHGrCiBmmOYeoRsrv2E=
-Address = 10.9.9.6/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = aCX1+V/GlCoQTsSi13IWYMCRr1f41kx0I4y5zG/6RVM=
+Address = 10.66.66.15/32,fd42:42:42::15/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = qcjluFUvM5EuY2xU5vduUPkAPJQ/We284ob0CGK13jE=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = lxC6RUpeugt4xK2C0BlXHQq0r0GiRJAz+4U4TDljXAw=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
+
 
 
 [Interface]
-PrivateKey = WC6Zn1wyyhM6k+zrkm5Tp6k3EoHwat0Wo7lXlJ+CEEY=
-Address = 10.9.9.7/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = OFq7pEKnzEklZHPbQTjfXJn9KFiT8RD+7ylK8bEKj1Y=
+Address = 10.66.66.16/32,fd42:42:42::16/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = kr0WPb7eeE38iYomZBPTNr+EKA8emRGk9V9Phn4HUoA=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = XILlV+hnTvTYRNbClDQvS4E84HcJ/t+Q4A2KOZV0eL8=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
 
 
 [Interface]
-PrivateKey = UGnbWCggfaEANAR0PbVC7gPSSpuSEEJXW1Weqs6Hx1Y=
-Address = 10.9.9.8/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = sEV7KxGxOBy9Ca1oo0qJwKJMPLgi77NruZhP8qRllHU=
+Address = 10.66.66.17/32,fd42:42:42::17/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = jx79uSn2ZE3Pss5DDomzle//mFOl0fA5UX43oM1Mw60=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = PGrayL3q3Ovh1KrTX29LUmtatFiPwhl2CQmw9XHgH7w=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
 
 
 [Interface]
-PrivateKey = kLEDfhID1AMIwWaoinw4NDgCVQpxZWvL1KRhq9wtQXY=
-Address = 10.9.9.9/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = 8ISadbk1Twob8MjapkGaD2FH70JSqZ0GWYXMCdeVkWQ=
+Address = 10.66.66.18/32,fd42:42:42::18/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = 7BMpCzZeTJIFAbShNHY7Qwv0ZshLE00w1TZLvxur/+w=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = LkqR+rL7z3/6R7qaZdM8MaY6si1k+1swhG2qSc4nMU0=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
 
 
 [Interface]
-PrivateKey = CEu6yW2wBWEfFg9gZVdhrRCf/bieuzOMCwQb3ifrdE8=
-Address = 10.9.9.10/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = eEWANGqAs84JlbrzfpqjonNLjqcaXPjejc6qDQz0qlk=
+Address = 10.66.66.19/32,fd42:42:42::19/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = evh11LFFvNqBMk7sKKYyudgdwUFlRA5IR7dM6b0kyfw=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = CCBuOtaEg3WAUS89aVIJ2ZkLiT+hPjmBJ/FVcAU02iM=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
 
 
 [Interface]
-PrivateKey = UN4ePjbYZfHPrjWSEf2gGCfuOL121azky9PtXzAHbWI=
-Address = 10.9.9.11/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = kJqadU6yQn9jjUryA1K2QORB92NrN7aRuwHdovqhmEk=
+Address = 10.66.66.20/32,fd42:42:42::20/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = f4lafnAfzQK9pTpbI91QG7GvuqQEFwgA7jHCDe0DDR4=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = mjlg0mIFToAQ28uPjkN+xxdZJ01ZH1jXR544gwD6NFI=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
+
 
 
 [Interface]
-PrivateKey = cLvdI3X0KKowcVvYvi2T+Y6N2c8hVVxM+feYO3zLAks=
-Address = 10.9.9.12/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = cOlPEOXhHrzbWd+Clu+ULqs6Rl8j/F+8aVI8QEudJFM=
+Address = 10.66.66.21/32,fd42:42:42::21/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = Mka3XSETVw/kwJEUrFwzzdtLoFIxWi22Kt0qBq/PUfU=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = h3M9O5gYpTD7Kw10jRe3kPkcuw+u6+UDkqxc5CyifQY=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
 
 
 [Interface]
-PrivateKey = sPJRBqIhSCCY8CtQ6uAip4YD6tNWyxGFIxqMHxeAilQ=
-Address = 10.9.9.13/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
+PrivateKey = GJx2D6tl/AhBr6kiFKWns9pU1i0/phA46nc8BAFUYmw=
+Address = 10.66.66.22/32,fd42:42:42::22/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
 Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
 
 [Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = ZjIthIwILnWc/GQrMuNMwapt1Ruu0NYsgPodP715UwU=
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = 90W6Oz3V5/b87xXjdSm3Y+3ICrids57heeyJlIPpCZw=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
 
-
-[Interface]
-PrivateKey = UDxju6d6GiNqslXh2Q8OiZHvKf3Utj2zWZYTOcrw5G0=
-Address = 10.9.9.14/32
-DNS = 1.1.1.1, 1.0.0.1
-MTU = 1280
-Jc = 6
-Jmin = 81
-Jmax = 226
-S1 = 49
-S2 = 35
-S3 = 39
-S4 = 13
-H1 = 1
-H2 = 2
-H3 = 3
-H4 = 4
-I1 = <r 128>
-HeaderProtectionKey = 2G5NaRhBgGt+haE5/ClGXTQDAHGhpcE0J+7e3otS7Hg=
-ContentPaddingAddition = 32-128
-
-[Peer]
-PublicKey = fTkdtt0Nt4DfyV0ZWBOiib5s0ZlEmOVv/C2Rc260c0g=
-PresharedKey = U3dVdiYAOIacyJWCXJKW7BQJHAsxYqupfMtHmKugk8A=
-Endpoint = 0.1.1.0:111
-AllowedIPs = 0.0.0.0/0, ::/0
-PersistentKeepalive = 33
