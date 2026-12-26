@@ -250,3 +250,27 @@ PresharedKey = 90W6Oz3V5/b87xXjdSm3Y+3ICrids57heeyJlIPpCZw=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
 
+
+[Interface]
+PrivateKey = IOBsb0QIqMepP/lUgfvjbqb32ILwSFc2lpaP5ZRiZVY=
+Address = 10.66.66.23/32,fd42:42:42::23/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = 4QrR4zrDKkfyEWSr0H1Ek/zTotN4JzOFXoyE9rWZuWg=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
