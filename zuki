@@ -274,3 +274,286 @@ PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
 PresharedKey = 4QrR4zrDKkfyEWSr0H1Ek/zTotN4JzOFXoyE9rWZuWg=
 Endpoint = 0.1.1.0:111
 AllowedIPs = 0.0.0.0/0, ::/0
+
+
+
+[Interface]
+PrivateKey = GJLU2n2vCPd6gcsnU/A6GCOVorY1HG3jSwnQ5HoFXH4=
+Address = 10.66.66.12/32,fd42:42:42::12/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = XxbCP2ldrrEmRTNa0fRwhaSjEGZmIJv/wJlTvqYjfmk=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+
+[Interface]
+PrivateKey = EGIMm6EeUF4fnVHKRhqR+kwKGgHse8+MA6hYQBSsLkw=
+Address = 10.66.66.11/32,fd42:42:42::11/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = mLirJvCXJQpfsAcMk8m/Mk1cNrOj8bv5NJFhPtHptHk=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+
+[Interface]
+PrivateKey = 2J8PGxRoiF73mKq9Q9+1JUVH7iyxTNhXWo01K2Sd2mA=
+Address = 10.66.66.10/32,fd42:42:42::10/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = N+jXtxT1Tt3sxY4JSgDlCc7qoXVvSjt4riiLpnZFxU4=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+
+[Interface]
+PrivateKey = kMAwSZZqZPbORrRVxDi5+o14waraOoMYkJNziIuhv0I=
+Address = 10.66.66.9/32,fd42:42:42::9/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = BwpxC6S/G1Xt1tYEuVa7p9fbjlV6OA1M4wSLv3LGjY0=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+
+[Interface]
+PrivateKey = QJFQ4KWqv3kB7Ikd633uuMWTaNEJ/mxHdgL5xRvi+Hs=
+Address = 10.66.66.8/32,fd42:42:42::8/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = esyy/5DbQT4SPxPNBVs9bzjrsmyWYo7mCHsaq4gwVMA=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+
+[Interface]
+PrivateKey = kHMBZNSqouaFQpr9rTrl7ZquidTcdlZgQjzmTltHvF4=
+Address = 10.66.66.7/32,fd42:42:42::7/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = jV59TzO0esJqiPt0ei00FGOwIW5jcSNxesShvPy+gyc=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+
+[Interface]
+PrivateKey = YChAaX0b7yc2uVS0zpFzw1mS6gNnvVi7Sgw2sVVMqUU=
+Address = 10.66.66.6/32,fd42:42:42::6/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = 1IN+yy3i6qe0CsneJJtglN3h4T/upfCZw8RvWltVYHA=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+[Interface]
+PrivateKey = IGp3a7gltIA4dSQ12zWXe6E7R84bW54Ijk5nlW2IqV8=
+Address = 10.66.66.5/32,fd42:42:42::5/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = 4uzfS9f70yM6mLcvz1GNkpp9+w5O1QVIzUyBgQDXRh0=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+[Interface]
+PrivateKey = mOZLB8I9NAPJB7A9sHNjib8UOIa1l4Ernn0jOywC208=
+Address = 10.66.66.4/32,fd42:42:42::4/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = rYm+pntrvrGW5HNgfKqKRj3BRBlcEvAURh0PWOwNbhw=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+
+[Interface]
+PrivateKey = +InJWybiwAfNjStzpFt2Cu4CneVX2sxSQQt21GXFmFA=
+Address = 10.66.66.3/32,fd42:42:42::3/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = MCP3ej/4MqwTo6QgWMp52jSvNZmzcJxKYJUrclNIM2g=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
+
+
+[Interface]
+PrivateKey = iCQN/u1cZk+0mGWt0epHaunYEEUh16MeTHnhdWjCxWg=
+Address = 10.66.66.2/32,fd42:42:42::2/128
+DNS = 1.1.1.1,1.0.0.1
+MTU = 1387
+Jc = 6
+Jmin = 50
+Jmax = 1000
+S1 = 119
+S2 = 149
+S3 = 148
+S4 = 33
+H1 = 65951414-165951413
+H2 = 821359807-921359806
+H3 = 1107897719-1207897718
+H4 = 1611259903-1711259902
+
+
+[Peer]
+PublicKey = XH9JAKOlA6unEov21pC4k0REBJuOnvZmiEu//fVmzXk=
+PresharedKey = QFMV3On5u9w/bMDSwaUNmN1iQwh1J1QP3b8j6J/EAus=
+Endpoint = 0.1.1.0:111
+AllowedIPs = 0.0.0.0/0, ::/0
